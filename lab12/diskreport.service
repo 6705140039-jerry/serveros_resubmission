@@ -1,0 +1,6 @@
+[Unit]
+Description=Disk Usage Report
+
+[Service]
+Type=oneshot
+ExecStart=/bin/bash -c 'df -h / >> /var/log/disk-report.log'
